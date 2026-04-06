@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+known_devices.json
+sentinel_log.json
+.env
+.internal/
